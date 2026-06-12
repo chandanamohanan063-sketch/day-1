@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Introduction</title>
+</head>
+<body>
+   <body>
+    <h1>Introduction</h1>
+
+        <p>Hello! My name is Chandana Mohanan. I am a BCA graduate from
+    <mark>Kannur University</mark> and an aspiring Web Developer.
+    I am currently pursuing a Web Development Internship to gain
+    practical industry experience.<br><br>I have skills in <em>HTML, CSS, and JavaScript</em> and enjoy
+    designing attractive and responsive web pages. I love learning
+    new technologies and solving real-world problems through coding.<br><br>
+        </p>
+
+    <h3>My Hobbies & Passions 🌟</h3>
+    <ul>
+        <li>💃 Dancing & 🕺 Choreographing new routines</li>
+        <li>🐶 Spending quality time with my dog</li>
+        <li>✨ Hanging out with my friends</li>
+        <li>🧶 Crocheting cool things</li>
+    </ul>
+
+    <h3>My Skills</h3>
+    <ul>
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+    </ul>
+
+    <h3>My Top 3 Goals 🚀</h3>
+    <ol>
+        <li>Master Frontend Development</li>
+        <li>Build 5 real-world projects</li>
+        <li>Get an internship</li>
+    </ol>
+
+    <h3>Connect with Me 🤝</h3>
+
+</body>
+</body>
+</html>
